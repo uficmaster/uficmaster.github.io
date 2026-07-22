@@ -99,10 +99,11 @@
       "company": "대한항공",
       "ticker": "003490",
       "title": "대한항공 합병, 항공우주 운동 많이 된다",
-      "sector": "항",
+      "sector": "항공",
       "opinion": "BUY",
       "date": "2026-03-04",
       "cohort": "22기",
+      "id": "2026-03-003490",
       "summary": "",
       "targetPrice": "42,400원",
       "currentPrice": "23,200원",
@@ -116,8 +117,7 @@
         "오예빈",
         "이주영"
       ],
-      "file": "reports/UFIC_----_---.pdf",
-      "id": "2026-03-003490"
+      "file": "reports/UFIC_----_---.pdf"
     },
     {
       "company": "디앤디파마텍",
@@ -145,7 +145,7 @@
       "company": "큐렉소",
       "ticker": "060280",
       "title": "큐렉소:Q의 스케일 업-수술· 재활 로봇 투트랙이 여는 성장옵션",
-      "sector": "헬스케어, 의료로",
+      "sector": "헬스케어, 의료로봇",
       "opinion": "BUY",
       "date": "2025-12-04",
       "cohort": "21기",
@@ -208,10 +208,11 @@
       "company": "SOOP",
       "ticker": "067160",
       "title": "'SOOP'에 SOUP처럼 빠져들",
-      "sector": "미디",
+      "sector": "미디어",
       "opinion": "BUY",
       "date": "2025-10-03",
       "cohort": "21",
+      "id": "2025-10-067160",
       "summary": "",
       "targetPrice": "86,133원",
       "currentPrice": "73,600원",
@@ -222,8 +223,7 @@
         "문소영",
         "사도윤"
       ],
-      "file": "reports/UFIC_SOOP_---.pdf",
-      "id": "2025-10-067160"
+      "file": "reports/UFIC_SOOP_---.pdf"
     }
   ]
 }
