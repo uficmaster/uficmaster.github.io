@@ -142,13 +142,14 @@
       "id": "2026-03-347850"
     },
     {
-      "company": "큐렉",
+      "company": "큐렉소",
       "ticker": "060280",
       "title": "큐렉소:Q의 스케일 업-수술· 재활 로봇 투트랙이 여는 성장옵션",
       "sector": "헬스케어, 의료로",
       "opinion": "BUY",
       "date": "2025-12-04",
       "cohort": "21기",
+      "id": "2025-12-060280",
       "summary": "",
       "targetPrice": "15,900원",
       "currentPrice": "13,780",
@@ -160,8 +161,7 @@
         "박서후",
         "강유민"
       ],
-      "file": "reports/UFIC_---_---.pdf",
-      "id": "2025-12-060280"
+      "file": "reports/UFIC_---_---.pdf"
     },
     {
       "company": "두산에너빌리티",
