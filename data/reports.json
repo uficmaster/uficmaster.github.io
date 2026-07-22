@@ -48,6 +48,30 @@
       "id": "2026-06-329180"
     },
     {
+      "company": "삼성SDI",
+      "ticker": "006400",
+      "title": "ESSential Growth",
+      "sector": "2차전지",
+      "opinion": "BUY",
+      "date": "2026-04-09",
+      "cohort": "23기",
+      "summary": "",
+      "targetPrice": "580,000원",
+      "currentPrice": "471,500원",
+      "upside": "+23%",
+      "authors": [
+        "박종현",
+        "오영주",
+        "가예림",
+        "김다온",
+        "문원재",
+        "최기석",
+        "한예준"
+      ],
+      "file": "reports/UFIC_--SDI_---.pdf",
+      "id": "2026-04-006400"
+    },
+    {
       "company": "한국전력",
       "ticker": "015760",
       "title": "한숨 짙은 전망",
@@ -70,6 +94,136 @@
       ],
       "file": "reports/UFIC_----_-----1-.pdf",
       "id": "2026-04-015760"
+    },
+    {
+      "company": "대한항공",
+      "ticker": "003490",
+      "title": "대한항공 합병, 항공우주 운동 많이 된다",
+      "sector": "항",
+      "opinion": "BUY",
+      "date": "2026-03-04",
+      "cohort": "22기",
+      "summary": "",
+      "targetPrice": "42,400원",
+      "currentPrice": "23,200원",
+      "upside": "+82.8%",
+      "authors": [
+        "김민성",
+        "강상훈",
+        "남해련",
+        "박종현",
+        "설지원",
+        "오예빈",
+        "이주영"
+      ],
+      "file": "reports/UFIC_----_---.pdf",
+      "id": "2026-03-003490"
+    },
+    {
+      "company": "디앤디파마텍",
+      "ticker": "347850",
+      "title": "빅파마의 Dilemma, 디앤로 Develop!",
+      "sector": "바이오",
+      "opinion": "BUY",
+      "date": "2026-03-04",
+      "cohort": "22기",
+      "summary": "",
+      "targetPrice": "140,700원",
+      "currentPrice": "70,000원",
+      "upside": "101%",
+      "authors": [
+        "손예진",
+        "김현지",
+        "신승현",
+        "심재영",
+        "한예준"
+      ],
+      "file": "reports/UFIC_------_-----1-.pdf",
+      "id": "2026-03-347850"
+    },
+    {
+      "company": "큐렉",
+      "ticker": "060280",
+      "title": "큐렉소:Q의 스케일 업-수술· 재활 로봇 투트랙이 여는 성장옵션",
+      "sector": "헬스케어, 의료로",
+      "opinion": "BUY",
+      "date": "2025-12-04",
+      "cohort": "21기",
+      "summary": "",
+      "targetPrice": "15,900원",
+      "currentPrice": "13,780",
+      "upside": "+15.4%",
+      "authors": [
+        "조유림",
+        "정경준",
+        "유채이",
+        "박서후",
+        "강유민"
+      ],
+      "file": "reports/UFIC_---_---.pdf",
+      "id": "2025-12-060280"
+    },
+    {
+      "company": "두산에너빌리티",
+      "ticker": "034020",
+      "title": "Do-All Doosan: 에너지 시장의 올라운더",
+      "sector": "전력",
+      "opinion": "BUY",
+      "date": "2025-12-03",
+      "cohort": "22",
+      "summary": "",
+      "targetPrice": "131,700원",
+      "currentPrice": "79,500원",
+      "upside": "+65.66%",
+      "authors": [
+        "손예진",
+        "오영주",
+        "김지호"
+      ],
+      "file": "reports/UFIC_-------_---.pdf",
+      "id": "2025-12-034020"
+    },
+    {
+      "company": "클래시스",
+      "ticker": "214150",
+      "title": "슈링크로 주가까지 리프팅, 클래시스",
+      "sector": "헬스케어, 미용 의료기기",
+      "opinion": "BUY",
+      "date": "2025-10-08",
+      "cohort": "21",
+      "summary": "",
+      "targetPrice": "63,000원",
+      "currentPrice": "49,450원",
+      "upside": "+27.4%",
+      "authors": [
+        "조유림",
+        "김민성",
+        "손예진",
+        "오영주"
+      ],
+      "file": "reports/UFIC_----_----2.pdf",
+      "id": "2025-10-214150"
+    },
+    {
+      "company": "SOOP",
+      "ticker": "067160",
+      "title": "'SOOP'에 SOUP처럼 빠져들",
+      "sector": "미디",
+      "opinion": "BUY",
+      "date": "2025-10-03",
+      "cohort": "21",
+      "summary": "",
+      "targetPrice": "86,133원",
+      "currentPrice": "73,600원",
+      "upside": "+17%",
+      "authors": [
+        "신지예",
+        "권수빈",
+        "문소영",
+        "사도윤"
+      ],
+      "file": "reports/UFIC_SOOP_---.pdf",
+      "id": "2025-10-067160"
     }
   ]
 }
