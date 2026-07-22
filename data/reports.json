@@ -1,0 +1,51 @@
+{
+  "_comment": "새 보고서를 올리려면: (1) PDF를 reports/ 폴더에 넣고 (2) 아래 배열 맨 앞에 항목을 하나 추가하세요. 자세한 방법은 README.md 참고.",
+  "reports": [
+    {
+      "company": "세아베스틸지주",
+      "ticker": "001430",
+      "title": "세아 야호",
+      "sector": "철강, 금속",
+      "opinion": "BUY",
+      "date": "2026-06-03",
+      "cohort": "23기",
+      "id": "2026-06-0014",
+      "summary": "",
+      "targetPrice": "80,500",
+      "currentPrice": "50,100",
+      "upside": "+60.7%",
+      "authors": [
+        "박종현",
+        "김서현",
+        "신승현",
+        "우예찬",
+        "윤장원",
+        "최지윤"
+      ],
+      "file": "reports/2026-06-03-001430.pdf"
+    },
+    {
+      "company": "HD현대중공업",
+      "ticker": "329180",
+      "title": "실적의 High-Drive",
+      "sector": "조선·기계",
+      "opinion": "BUY",
+      "date": "2026-06-03",
+      "cohort": "23기",
+      "summary": "",
+      "targetPrice": "795,476원",
+      "currentPrice": "673,000원",
+      "upside": "+18.19%",
+      "authors": [
+        "한승우",
+        "신화진",
+        "김민서",
+        "박재혁",
+        "이하정",
+        "정의윤"
+      ],
+      "file": "reports/2026-06-03-329180.pdf",
+      "id": "2026-06-329180"
+    }
+  ]
+}
