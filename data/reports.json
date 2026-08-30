@@ -2,6 +2,53 @@
   "_comment": "새 보고서를 올리려면: (1) PDF를 reports/ 폴더에 넣고 (2) 아래 배열 맨 앞에 항목을 하나 추가하세요. 자세한 방법은 README.md 참고.",
   "reports": [
     {
+      "company": "네오팜",
+      "ticker": "092730",
+      "title": "K-팜 Playlist",
+      "sector": "화장품",
+      "opinion": "BUY",
+      "date": "2026-08-28",
+      "cohort": "23기",
+      "summary": "",
+      "targetPrice": "34,400",
+      "currentPrice": "23,400",
+      "upside": "+47%",
+      "authors": [
+        "신화진",
+        "김다온",
+        "오예빈",
+        "김도연",
+        "박서연",
+        "이동"
+      ],
+      "file": "reports/2026-08-28-092730.pdf",
+      "id": "2026-08-092730"
+    },
+    {
+      "company": "피에스케이",
+      "ticker": "319660",
+      "title": "이거 사면 제 손실도 STRIP 해주나요",
+      "sector": "반도체",
+      "opinion": "BUY",
+      "date": "2026-08-28",
+      "cohort": "23기",
+      "summary": "DRY STRIP 절대강자,Fab증설의 온전한 수혜자\n실적이 견인할 주가",
+      "targetPrice": "166,200원",
+      "currentPrice": "129,500",
+      "upside": "+28.3%",
+      "authors": [
+        "김재헌",
+        "두연수",
+        "김은솔",
+        "박재원",
+        "박현우",
+        "원상훈",
+        "이진수"
+      ],
+      "file": "reports/2026-08-28-319660.pdf",
+      "id": "2026-08-319660"
+    },
+    {
       "company": "세아베스틸지주",
       "ticker": "001430",
       "title": "세아 야호",
