@@ -2,6 +2,53 @@
   "_comment": "새 보고서를 올리려면: (1) PDF를 reports/ 폴더에 넣고 (2) 아래 배열 맨 앞에 항목을 하나 추가하세요. 자세한 방법은 README.md 참고.",
   "reports": [
     {
+      "company": "한국기업평가",
+      "ticker": "034950",
+      "title": "AAA를 가져가~",
+      "sector": "금융",
+      "opinion": "BUY",
+      "date": "2026-12-03",
+      "cohort": "24기",
+      "summary": "",
+      "targetPrice": "109,000",
+      "currentPrice": "98,300",
+      "upside": "+10.9%",
+      "authors": [
+        "김은솔",
+        "심재영",
+        "김예원",
+        "임지윤",
+        "장서영",
+        "최주영",
+        "황수"
+      ],
+      "file": "reports/2026-12-03-034950.pdf",
+      "id": "2026-12-034950"
+    },
+    {
+      "company": "코웨이",
+      "ticker": "021240",
+      "title": "No way? Coway! 해외가 끌고, 국내가 받치고, 환원이 더한다",
+      "sector": "소비재",
+      "opinion": "BUY",
+      "date": "2026-12-02",
+      "cohort": "24기",
+      "summary": "",
+      "targetPrice": "135,000",
+      "currentPrice": "98,100원",
+      "upside": "+37.6%",
+      "authors": [
+        "김유성",
+        "두연수",
+        "이하정",
+        "김도연",
+        "노예진",
+        "박서연"
+      ],
+      "file": "reports/2026-12-02-021240.pdf",
+      "id": "2026-12-021240"
+    },
+    {
       "company": "오로라",
       "ticker": "039830",
       "title": "오로라 더 오르리",
